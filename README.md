@@ -25,7 +25,7 @@ Muhandislik, dasturlash va avtomatlashtirish yo'nalishlarida loyihalar ustida is
 > Bu yerda har kuni ertalab Gemini tomonidan yangi maslahat avtomatik e'lon qilinadi:
 
 <!-- GEMINI_QUOTE_START -->
-> 💡 **Kunning maslahati:** Kodingizni shunday yozingki, kelajakdagi o'zingiz sizdan minnatdor bo'lsin. Eng yaxshi dasturchi — xato qilmaydigan emas, har bir «bug»dan saboq olib ilgarilaydigan insondir!
+> 💡 **Kunning maslahati:** Mukammal kod yozishni emas, muammoni sodda hal qilishni o'rganing. Bugun sizni qiynayotgan xato (bug) — ertangi yuqori tajribangizning poydevoridir!
 <!-- GEMINI_QUOTE_END -->
 
 ---
