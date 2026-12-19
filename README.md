@@ -25,7 +25,7 @@ Muhandislik, dasturlash va avtomatlashtirish yo'nalishlarida loyihalar ustida is
 > Bu yerda har kuni ertalab Gemini tomonidan yangi maslahat avtomatik e'lon qilinadi:
 
 <!-- GEMINI_QUOTE_START -->
-> 💡 **Kunning maslahati:** Kodingiz ishlamay qolganda kompyuterdan uzoqlashing va biroz piyoda yuring. Ba'zan eng kuchli debagger — bu toza havo va dam olgan miyadir!
+> 💡 **Kunning maslahati:** Mukammal kod yozishni kutmang, avval ishlaydigan versiyasini yarating va uni bosqichma-bosqich yaxshilang. Har bir buyuk dastur oddiy bir qatordan boshlanadi.
 <!-- GEMINI_QUOTE_END -->
 
 ---
